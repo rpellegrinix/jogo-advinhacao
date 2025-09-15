@@ -1,0 +1,70 @@
+/* CSS Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: rgb(143, 139, 196);
+  color: black;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  border: 50px solid black;
+}
+
+.container {
+  border: 2px solid black;
+  padding: 20px;
+  background-color: white;
+  max-width: 600px;
+  text-align: center;
+}
+
+
+
+h1 {
+  background-color: rgba(68, 63, 99, 0.986);
+  border: 4px double black;
+  padding: 10px;
+  font-size: 45px;
+}
+
+h2 {
+  padding: 10px;
+  font-size: 30px;
+}
+
+p {
+  padding: 7px;
+  font-size: 20px;
+}
+
+h3 {
+  padding: 20px;
+  font-size: 27px;
+}
+
+input[type="number"] {
+  padding: 10px;
+  width: 300px;
+  height: 40px;
+  font-size: 20px;
+  background-color: rgba(68, 63, 99, 0.986);
+}
+
+button {
+  background-color: rgba(68, 63, 99, 0.986);
+  width: 300px;
+  height: 40px;
+  font-size: 20px;
+}
+
+button:hover {
+  background-color: rgba(50, 45, 80, 0.986);
+}

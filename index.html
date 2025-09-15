@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="PT-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jogo de Adivinhação</title>
+  <script src="jogo.js" defer></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+ <div class="container">
+  <h1> Jogo de Advinhação </h1>
+  <h2> Bem-Vindo ao Jogo de Adivinhação! </h2>
+  <p> O computador escolheu um número secreto entre 1 e 100. Seu objetivo é descobrir qual é esse número.</p>
+  <p> A cada tentativa você vai receber uma dica: "O número secreto é maior" ou "O número secreto é menor"</p>
+  <p> Você tem um número limitado de tentativas para acertar.</p>
+  <p> Boa sorte e divirta-se! </p>
+
+  <h3> Digite um número entre 1 e 100: </h3>
+  
+  <input type="number" id="palpite" min="1" max="100" />
+  <button id="chutar">Chutar</button>
+
+  <p id="mensagem"></p>
+  <p id="tentativasRestantes"></p>
+ </div> 
+</body>
+</html>
